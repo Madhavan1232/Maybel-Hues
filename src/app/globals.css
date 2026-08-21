@@ -1,61 +1,99 @@
 @import "tailwindcss";
 
 :root {
-  /* Centralized Maybel Hues Global Design Tokens */
-  --background: #F6F1EC;         /* Warm light cream (dominant background) */
-  --foreground: #1E1C13;         /* Near-black (primary text color for headings, body, nav, labels) */
+  /* Maybel Hues Brand Design Tokens */
+  --background: #FAF8F5;         /* Soft warm ivory */
+  --background-secondary: #F2EDE6; /* Soft warm beige */
+  --foreground: #122023;         /* Deep dark teal charcoal */
 
-  --primary: #0A414B;            /* Deep artistic teal (primary buttons, CTAs, active nav, enquiry) */
-  --primary-foreground: #FFFFFF;  /* White text on primary teal buttons */
+  --primary: #0A414B;            /* Deep oceanic teal */
+  --primary-hover: #072C33;      /* Dark teal hover */
+  --primary-foreground: #FAF8F5; /* Warm white */
 
-  --secondary: #436D6F;          /* Muted teal (secondary accents, icons, subtle highlights) */
+  --secondary: #2B7688;          /* Muted teal */
   --secondary-foreground: #FFFFFF;
 
-  --accent: #C0B6A8;             /* Warm beige (borders, dividers, decorative accents) */
-  --surface: #FFFFFF;            /* Pure white (cards, surface containers, contrast elements) */
-
-  --border: #C0B6A8;             /* Warm beige border default */
-  --input-bg: #EAE4DC;           /* Warm input field surface */
+  --accent: #C0B6A8;             /* Warm sand / beige */
+  --border: #D8CEBF;             /* Subtle warm border */
+  --surface: #FFFFFF;            /* Pure white surface */
+  --input-bg: #F4EFEA;           /* Input field background */
 }
 
 @theme {
   --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
   --color-foreground: var(--foreground);
 
   --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
   --color-primary-foreground: var(--primary-foreground);
 
   --color-secondary: var(--secondary);
   --color-secondary-foreground: var(--secondary-foreground);
 
   --color-accent: var(--accent);
-  --color-surface: var(--surface);
   --color-border: var(--border);
+  --color-surface: var(--surface);
 
-  /* Direct utility tokens matching Maybel Hues Palette */
-  --color-cream: #F6F1EC;
-  --color-near-black: #1E1C13;
   --color-deep-teal: #0A414B;
-  --color-muted-teal: #436D6F;
-  --color-warm-beige: #C0B6A8;
+  --color-dark-teal: #072C33;
+  --color-muted-teal: #2B7688;
+  --color-soft-teal: #436D6F;
+  --color-warm-ivory: #FAF8F5;
+  --color-warm-cream: #F6F1EC;
+  --color-warm-beige: #F2EDE6;
+  --color-border-beige: #D8CEBF;
+  --color-dark-text: #122023;
 
-  /* Apple SF Pro Typography System */
-  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-serif: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  /* Unified Apple/Cosmic Modern Sans-Serif Typography System */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-sans-family), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-sans-family), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-sans-family), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-.font-sf,
-.font-display,
-.font-serif,
-.font-sans {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+html {
+  scroll-behavior: smooth;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-sans-family), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 body {
   background-color: var(--background);
   color: var(--foreground);
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-sans-family), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+}
+
+/* Typography Hierarchy Helpers (All using unified sans-serif) */
+.font-display {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-sans-family), sans-serif;
+}
+
+/* Subtle gallery image overlay effects */
+.artwork-frame {
+  box-shadow: 0 10px 30px -10px rgba(10, 65, 75, 0.12), 0 4px 12px -4px rgba(18, 32, 35, 0.06);
+}
+
+.artwork-frame-hover:hover {
+  box-shadow: 0 20px 40px -12px rgba(10, 65, 75, 0.2), 0 8px 20px -6px rgba(18, 32, 35, 0.1);
+}
+
+/* Smooth scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8CEBF;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0A414B;
 }

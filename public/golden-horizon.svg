@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="100%" height="100%">
+  <defs>
+    <!-- Sunset Cream Base -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDF0A6"/>
+      <stop offset="40%" stop-color="#F6F1EC"/>
+      <stop offset="100%" stop-color="#EAE4DC"/>
+    </linearGradient>
+
+    <!-- Deep Teal Ocean -->
+    <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A414B"/>
+      <stop offset="60%" stop-color="#145A66"/>
+      <stop offset="100%" stop-color="#05252B"/>
+    </linearGradient>
+
+    <!-- Gold Foil Reflection -->
+    <linearGradient id="goldReflect" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#FDF0A6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Canvas -->
+  <rect width="1000" height="750" fill="url(#skyGrad)"/>
+
+  <!-- Sun Disc -->
+  <circle cx="500" cy="320" r="130" fill="#D4AF37" opacity="0.4"/>
+  <circle cx="500" cy="320" r="90" fill="#FDF0A6" opacity="0.8"/>
+
+  <!-- Ocean Waves / Horizon -->
+  <path d="M 0 380 Q 250 350 500 370 T 1000 350 L 1000 750 L 0 750 Z" fill="url(#oceanGrad)"/>
+
+  <!-- Horizon Gold Foil Stroke -->
+  <path d="M 0 375 Q 350 355 700 370 T 1000 360" fill="none" stroke="url(#goldReflect)" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- Textured Water Highlights -->
+  <path d="M 150 480 Q 500 440 850 470" fill="none" stroke="#FDF0A6" stroke-width="12" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 250 560 Q 500 530 750 550" fill="none" stroke="#D4AF37" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 100 640 Q 500 600 900 630" fill="none" stroke="#F6F1EC" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Gold Leaf Accent Texture -->
+  <circle cx="480" cy="450" r="5" fill="#FDF0A6"/>
+  <circle cx="510" cy="470" r="7" fill="#D4AF37"/>
+  <circle cx="460" cy="490" r="4" fill="#FDF0A6"/>
+</svg>

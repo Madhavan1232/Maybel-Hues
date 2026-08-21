@@ -1,26 +1,61 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Centralized Maybel Hues Global Design Tokens */
+  --background: #F6F1EC;         /* Warm light cream (dominant background) */
+  --foreground: #1E1C13;         /* Near-black (primary text color for headings, body, nav, labels) */
+
+  --primary: #0A414B;            /* Deep artistic teal (primary buttons, CTAs, active nav, enquiry) */
+  --primary-foreground: #FFFFFF;  /* White text on primary teal buttons */
+
+  --secondary: #436D6F;          /* Muted teal (secondary accents, icons, subtle highlights) */
+  --secondary-foreground: #FFFFFF;
+
+  --accent: #C0B6A8;             /* Warm beige (borders, dividers, decorative accents) */
+  --surface: #FFFFFF;            /* Pure white (cards, surface containers, contrast elements) */
+
+  --border: #C0B6A8;             /* Warm beige border default */
+  --input-bg: #EAE4DC;           /* Warm input field surface */
 }
 
-@theme inline {
+@theme {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-accent: var(--accent);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+
+  /* Direct utility tokens matching Maybel Hues Palette */
+  --color-cream: #F6F1EC;
+  --color-near-black: #1E1C13;
+  --color-deep-teal: #0A414B;
+  --color-muted-teal: #436D6F;
+  --color-warm-beige: #C0B6A8;
+
+  /* Apple SF Pro Typography System */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.font-sf,
+.font-display,
+.font-serif,
+.font-sans {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", var(--font-inter), "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
